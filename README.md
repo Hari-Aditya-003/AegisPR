@@ -1,5 +1,11 @@
 # AegisPR
 
+## V1 architecture review and maintenance proposal
+
+See [V1 system architecture](architecture.md) and [V1 architecture decisions](decisions.md) for the trusted private generated-test and repair workflow, token-free CLI, current SQLite/API model, execution boundaries, risks and proposed maintenance gates. Architecture decisions are pending owner approval.
+
+The [V2 repository](https://github.com/Hari-Aditya-003/AegisPR-V2-Apart-Research) is the proposed primary development base.
+
 Don't trust a PR. Prove it.
 
 AegisPR is an evidence-backed pull request verification agent powered by NVIDIA Nemotron on Nebius Token Factory. It analyzes a code change, proposes targeted tests, executes the same test against the base and pull request commits, and reports what the resulting evidence supports—including when the answer is inconclusive.
